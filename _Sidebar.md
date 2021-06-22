@@ -1,13 +1,13 @@
 **Descripción del problema**
-* [Descripción](wiki/Descripcion)
+* [Descripción](Descripcion)
 
 **Primeros pasos**
-* [Ejecución](wiki/Ejecucion)
+* [Ejecución](Ejecucion)
 
 **Código**
-* [Descripción general](wiki/DescripcionGeneral)
-* [Archivos](wiki/Archivos)
-  * [main.py](wiki/Main)
-  * [datos_archivo.py](wiki/DatosArchivo)
-  * [problema.py](wiki/Problema)
-  * [sim_an.py](wiki/SimAn)
+* [Descripción general](DescripcionGeneral)
+* [Archivos](Archivos)
+  * [main.py](Main)
+  * [datos_archivo.py](DatosArchivo)
+  * [problema.py](Problema)
+  * [sim_an.py](SimAn)
