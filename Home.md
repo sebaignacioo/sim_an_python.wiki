@@ -19,7 +19,7 @@ tipo TSP (Vendedor viajero).
 * [Ejecución](Ejecucion)
 
 **Código**
-* [Descripción general](DescripcionGeneral)
+* [Descripción general](DescripcionGeneralCodigo)
 * [Archivos](Archivos)
   * [main.py](Main)
   * [datos_archivo.py](DatosArchivo)
