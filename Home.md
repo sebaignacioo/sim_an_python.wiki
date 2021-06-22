@@ -12,4 +12,4 @@ tipo TSP (Vendedor viajero).
 
 ## Indice
 
-- [Ejemplo](Archivos/Ejemplo.md)
+- [Ejemplo](wiki/Ejemplo)
