@@ -1,3 +1,6 @@
+**Inicio**
+* [Inicio](Home)
+
 **Descripción del problema**
 * [Descripción](Descripcion)
 
