@@ -1,4 +1,4 @@
-# [datos_archivo.py](../blob/main/)
+# [datos_archivo.py](../blob/main/datos_archivo.py)
 
 Este archivo contiene una única función, y corresponde a centralizar el proceso de importación de datos de la 
 instancia del problema, desde el archivo correspondiente.
