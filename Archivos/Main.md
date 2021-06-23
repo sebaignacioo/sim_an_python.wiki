@@ -1,4 +1,4 @@
-# main.py
+# [main.py](../blob/main/main.py)
 
 Este archivo contiene el programa principal de la solución planteada.
 
@@ -9,6 +9,17 @@ Este archivo no contiene clases
 Este archivo contiene 2 funciones
 
 ### Función obtener_esfuerzo
+```python
+def obtener_esfuerzo(e: SolucionProblema):
+    """
+    Función que retorna el esfuerzo de la solución entregada como parámetro.
+    @type e: SolucionProblema
+    @param e: Solución de la que se desea obtener el esfuerzo.
+    @rtype: float
+    @return: Esfuerzo de la solución entregada como parámetro.
+    """
+    ...
+```
 **Descripcion**
 * Función que retorna el esfuerzo de la solución entregada como parámetro.
 
@@ -19,6 +30,14 @@ Este archivo contiene 2 funciones
 * *(float)*: Esfuerzo de la solución entregada como parámetro.
 
 ### Funcion main
+
+```python
+def main():
+    """
+    Función principal. Encargada de iniciar la ejecución del programa.
+    """
+```
+
 **Descripcion**
 * Función principal. Encargada de iniciar la ejecución del programa.
 
