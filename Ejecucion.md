@@ -4,6 +4,8 @@
 
 # Ejecución
 
+## Entorno local
+
 Para ejecutar el programa, es necesario tener instalado Python en el computador. Este programa fue escrito en la 
 versión 3.9.4, y se recomienda tener al menos la versión 3.8.x.
 
@@ -16,5 +18,11 @@ Una vez revisados los requerimientos, para ejecutar el programa se debe ejecutar
 * ![Windows][logowindows] o ![Linux][logolinux] `python main.py`
 * ![Windows][logomacos] `python3 main.py`
 
+## Replit
+
+Para ejecutar el programa desde el servicio colaboratívo Replit, es necesario acceder a [este link](https://replit.com/@SebaGarciaD/simanpython "Repositorio Replit") y presionar el botón `run`. El repositorio está configurado para 
+automatizar la tarea de ejecución del programa.
+
 ## Links de interés
 * [Página de descarga de Python](https://www.python.org/downloads/ "Download Python | Python.org")
+* [Repositorio en Replit](https://replit.com/@SebaGarciaD/simanpython "Repositorio Replit")

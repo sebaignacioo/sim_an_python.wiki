@@ -3,6 +3,8 @@
 
 **Primeros pasos**
 * [Ejecución](Ejecucion)
+  * [Entorno local](Ejecucion#entorno-local)
+  * [Replit](Ejecucion#replit)
 
 **Código**
 * [Descripción general](DescripcionGeneralCodigo)
