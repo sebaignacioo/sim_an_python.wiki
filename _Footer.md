@@ -1,5 +1,4 @@
-[[Inicio|Home]] */* [[Ejecución|Ejecucion]] */* [[Descripción código|DescripcionGeneralCodigo]] */* [
-[Archivos|Archivos]]
+[[Inicio|Home]] */* [[Ejecución|Ejecucion]] */* [[Descripción código|DescripcionGeneralCodigo]] */* [[Archivos|Archivos]]
 
 **Escuela de Ingeniería Informática - PUCV**
 
